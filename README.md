@@ -23,16 +23,15 @@
 
 
 <h3>👩🏻‍🍳 whoami</h3>
-☕ Café Menu — My Projects
+### ☕ Café Menu — My Projects
 
 | Project | Description | Live Demo |
 | :--- | :--- | :---: |
-| self-tracking | 📊 A personal self-tracking dashboard to explore progress visualization, web development, and continuous improvement.| [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)]([https://link-web-1.com](https://self-tracking-snowy.vercel.app/)) |
-| Cayyo_Stww | 🌷 My little digital garden — a personal website for creativity, music, and everyday joys. ♡ | [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)]([https://link-web-2.com](https://cayyo-stww.vercel.app/)) |
-| cayyoxmas | 🎄 A little Christmas website made with code and love, spreading holiday joy to friends and family.| [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)]([https://link-web-2.com](https://cayyoxmas.netlify.app/)) |
-|tinyThings | ✨ Discover little facts, surprising knowledge, and everyday wonders — one tiny thing at a time. 🌱| [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)]([https://link-web-2.com](https://tinythings-umber.vercel.app/)) |
-| Cayyo_Stww | 🩺 My first health-tracking web project — an early prototype with plenty of room to grow. 🌱| [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)]([https://link-web-2.com][(https://synchealth.netlify.app/)) |
-
+| **self-tracking** | 📊 A personal self-tracking dashboard to explore progress visualization, web development, and continuous improvement. | [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)](https://self-tracking-snowy.vercel.app/) |
+| **Cayyo_Stww** | 🌷 My little digital garden — a personal website for creativity, music, and everyday joys. ♡ | [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)](https://cayyo-stww.vercel.app/) |
+| **cayyoxmas** | 🎄 A little Christmas website made with code and love, spreading holiday joy to friends and family. | [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)](https://cayyoxmas.netlify.app/) |
+| **tinyThings** | ✨ Discover little facts, surprising knowledge, and everyday wonders — one tiny thing at a time. 🌱 | [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)](https://tinythings-umber.vercel.app/) |
+| **SyncHealth** | 🩺 My first health-tracking web project — an early prototype with plenty of room to grow. 🌱 | [![Visit](https://img.shields.io/badge/LIVE-OPEN-F3E5AB?style=flat-square&labelColor=5C4033&color=E6C27A)](https://synchealth.netlify.app/) |
 
 <table>
 <tr>
